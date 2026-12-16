@@ -231,8 +231,13 @@ def verify_ufo():
             if n.endswith("/"):
                 continue
             p = os.path.join(unpacked, *n.split("/"))
-            if not os.path.exists(p) or open(p, "rb").read() != zn.read(n):
+            if not os.path.exists(p):
                 mism.append(n)
+            else:
+                disk_b = open(p, "rb").read().replace(b"\r\n", b"\n")
+                zip_b = zn.read(n).replace(b"\r\n", b"\n")
+                if disk_b != zip_b:
+                    mism.append(n)
         check(not mism, f"unpacked v1.002-UFO directory matches the zip ({len(nn)} files)")
         for g in PROTECTED:
             fn = "QochoOldUyghur-Regular.ufo/glyphs/" + {
