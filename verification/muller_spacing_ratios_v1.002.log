@@ -1,0 +1,165 @@
+Muller Line 0: baseline_ribbon=[90..128] (thick=39px), median_tooth_top=77.0, base_bot_to_tooth_top=51.0px, median_full_body_h=79.0px
+Muller Line 1: baseline_ribbon=[322..349] (thick=28px), median_tooth_top=294.0, base_bot_to_tooth_top=55.0px, median_full_body_h=69.0px
+Muller Line 2: baseline_ribbon=[514..545] (thick=32px), median_tooth_top=491.0, base_bot_to_tooth_top=54.0px, median_full_body_h=77.0px
+Muller Line 3: baseline_ribbon=[708..743] (thick=36px), median_tooth_top=688.0, base_bot_to_tooth_top=55.0px, median_full_body_h=80.0px
+Muller Line 4: baseline_ribbon=[908..940] (thick=33px), median_tooth_top=888.0, base_bot_to_tooth_top=52.0px, median_full_body_h=73.0px
+Muller Line 5: baseline_ribbon=[1110..1140] (thick=31px), median_tooth_top=1085.0, base_bot_to_tooth_top=55.0px, median_full_body_h=75.0px
+
+Muller Pure Kashida Baseline Thickness: median=16.00 px, mean=18.52 px
+Muller Above-Baseline Core Height (y=0 to tooth top, comparable to Qocho y=[0..231]): mean=53.67 px
+Muller Standard Word Full Body Height (including descenders, excluding pe/dots): mean=74.16 px, median=75.00 px
+
+=== QOCHO / KEYBOARD TOKENS & GAPS PER LINE (IN FONT UNITS [1000 UPM] & PT [28 PT]) ===
+
+Line 0:
+  [0] word  baştıηı           : w=2245.0 u ( 62.86 pt), body_h= 393 u, L_glyph=yodhuyg.fina, R_glyph=peuyg.init
+  [1] word  ülüş              : w=1677.0 u ( 46.96 pt), body_h= 407 u, L_glyph=shinuyg.fina, R_glyph=alephuyg.init
+  [2] word  altı              : w=1401.0 u ( 39.23 pt), body_h= 436 u, L_glyph=yodhuyg.fina, R_glyph=alephuyg.init
+  [3] punct ••                : w= 242.0 u (  6.78 pt), body_h= 191 u, L_glyph=PunctuationTwoBars, R_glyph=PunctuationTwoBars
+      GAP (word-word) baştıηı -> ülüş: bbox_gap= 170.0 u ( 4.76 pt) | baseline_zone_gap= 181.9 u ( 5.09 pt)  [yodhuyg.fina | alephuyg.init]
+      GAP (word-word) ülüş -> altı: bbox_gap= 165.0 u ( 4.62 pt) | baseline_zone_gap= 216.8 u ( 6.07 pt)  [shinuyg.fina | alephuyg.init]
+      GAP (punct-adj) altı -> ••: bbox_gap= 138.0 u ( 3.86 pt) | baseline_zone_gap= 149.9 u ( 4.20 pt)  [yodhuyg.fina | PunctuationTwoBars]
+
+Line 1:
+  [0] word  toηa              : w=1826.0 u ( 51.13 pt), body_h= 394 u, L_glyph=alephuyg, R_glyph=tawuyg.init
+  [1] word  yaηa              : w=1714.0 u ( 47.99 pt), body_h= 394 u, L_glyph=alephuyg, R_glyph=yodhuyg.init
+  [2] word  täg               : w=1249.0 u ( 34.97 pt), body_h= 361 u, L_glyph=kaphuyg.fina, R_glyph=tawuyg.init
+  [3] word  küç--lüg          : w=3121.0 u ( 87.39 pt), body_h= 424 u, L_glyph=kaphuyg.fina, R_glyph=kaphuyg.init_wawuyg.init
+      GAP (word-word) toηa -> yaηa: bbox_gap= 172.0 u ( 4.82 pt) | baseline_zone_gap= 172.0 u ( 4.82 pt)  [alephuyg | yodhuyg.init]
+      GAP (word-word) yaηa -> täg: bbox_gap= 170.0 u ( 4.76 pt) | baseline_zone_gap= 170.0 u ( 4.76 pt)  [alephuyg | tawuyg.init]
+      GAP (word-word) täg -> küç--lüg: bbox_gap= 175.0 u ( 4.90 pt) | baseline_zone_gap= 175.0 u ( 4.90 pt)  [kaphuyg.fina | kaphuyg.init_wawuyg.init]
+
+Line 2:
+  [0] word  ärsär             : w=1382.0 u ( 38.70 pt), body_h= 384 u, L_glyph=reshuyg.fina, R_glyph=alephuyg.init
+  [1] word  y(é)mä            : w=1445.0 u ( 40.46 pt), body_h= 398 u, L_glyph=alephuyg.fina, R_glyph=yodhuyg.init
+  [2] punct ••                : w= 242.0 u (  6.78 pt), body_h= 191 u, L_glyph=PunctuationTwoBars, R_glyph=PunctuationTwoBars
+  [3] word  anta--oḳ         : w=2585.0 u ( 72.38 pt), body_h= 429 u, L_glyph=gimelHethuyg.fina, R_glyph=alephuyg.init
+  [4] word  tolp              : w=1327.0 u ( 37.16 pt), body_h= 656 u, L_glyph=peuyg.fina, R_glyph=tawuyg.init
+  [5] word  marım             : w=1468.0 u ( 41.10 pt), body_h= 454 u, L_glyph=memuyg.fina, R_glyph=memuyg.init
+      GAP (word-word) ärsär -> y(é)mä: bbox_gap= 169.0 u ( 4.73 pt) | baseline_zone_gap= 271.8 u ( 7.61 pt)  [reshuyg.fina | yodhuyg.init]
+      GAP (punct-adj) y(é)mä -> ••: bbox_gap= 139.0 u ( 3.89 pt) | baseline_zone_gap= 139.0 u ( 3.89 pt)  [alephuyg.fina | PunctuationTwoBars]
+      GAP (punct-adj) •• -> anta--oḳ: bbox_gap= 139.0 u ( 3.89 pt) | baseline_zone_gap= 139.0 u ( 3.89 pt)  [PunctuationTwoBars | alephuyg.init]
+      GAP (word-word) anta--oḳ -> tolp: bbox_gap= 169.0 u ( 4.73 pt) | baseline_zone_gap= 234.0 u ( 6.55 pt)  [gimelHethuyg.fina | tawuyg.init]
+      GAP (word-word) tolp -> marım: bbox_gap= 206.0 u ( 5.77 pt) | baseline_zone_gap= 206.0 u ( 5.77 pt)  [peuyg.fina | memuyg.init]
+
+Line 3:
+  [0] word  ları              : w=1055.0 u ( 29.54 pt), body_h= 400 u, L_glyph=yodhuyg.fina, R_glyph=leshuyg.init
+  [1] word  ät'öz             : w=1508.0 u ( 42.22 pt), body_h= 295 u, L_glyph=zayinuyg.fina, R_glyph=alephuyg.init
+  [2] word  läri              : w=1056.0 u ( 29.57 pt), body_h= 400 u, L_glyph=yodhuyg.fina, R_glyph=leshuyg.init
+  [3] word  barça--ḳoġşayur  : w=4077.0 u (114.16 pt), body_h= 389 u, L_glyph=reshuyg.fina, R_glyph=peuyg.init
+  [4] punct ••                : w= 242.0 u (  6.78 pt), body_h= 191 u, L_glyph=PunctuationTwoBars, R_glyph=PunctuationTwoBars
+  [5] word  kögüz             : w=1624.0 u ( 45.47 pt), body_h= 385 u, L_glyph=zayinuyg.fina, R_glyph=kaphuyg.init_wawuyg.init
+      GAP (word-word) ları -> ät'öz: bbox_gap= 171.0 u ( 4.79 pt) | baseline_zone_gap= 182.9 u ( 5.12 pt)  [yodhuyg.fina | alephuyg.init]
+      GAP (word-word) ät'öz -> läri: bbox_gap= 172.0 u ( 4.82 pt) | baseline_zone_gap= 177.6 u ( 4.97 pt)  [zayinuyg.fina | leshuyg.init]
+      GAP (word-word) läri -> barça--ḳoġşayur: bbox_gap= 169.0 u ( 4.73 pt) | baseline_zone_gap= 180.9 u ( 5.07 pt)  [yodhuyg.fina | peuyg.init]
+      GAP (punct-adj) barça--ḳoġşayur -> ••: bbox_gap= 135.0 u ( 3.78 pt) | baseline_zone_gap= 237.8 u ( 6.66 pt)  [reshuyg.fina | PunctuationTwoBars]
+      GAP (punct-adj) •• -> kögüz: bbox_gap= 142.0 u ( 3.98 pt) | baseline_zone_gap= 142.0 u ( 3.98 pt)  [PunctuationTwoBars | kaphuyg.init_wawuyg.init]
+
+Line 4:
+  [0] word  intä              : w=1610.0 u ( 45.08 pt), body_h= 286 u, L_glyph=alephuyg.fina, R_glyph=yodhuyg.init
+  [1] word  yüräki            : w=1638.0 u ( 45.86 pt), body_h= 394 u, L_glyph=yodhuyg, R_glyph=yodhuyg.init
+  [2] word  suçınur           : w=1900.0 u ( 53.20 pt), body_h= 382 u, L_glyph=reshuyg.fina, R_glyph=samekhuyg.init
+  [3] punct ••                : w= 242.0 u (  6.78 pt), body_h= 191 u, L_glyph=PunctuationTwoBars, R_glyph=PunctuationTwoBars
+  [4] word  bütün             : w=2026.0 u ( 56.73 pt), body_h= 379 u, L_glyph=nunuyg.fina, R_glyph=peuyg.init_wawuyg.init
+  [5] word  ät'öz             : w=1506.0 u ( 42.17 pt), body_h= 295 u, L_glyph=zayinuyg.fina, R_glyph=alephuyg.init
+      GAP (word-word) intä -> yüräki: bbox_gap= 173.0 u ( 4.84 pt) | baseline_zone_gap= 173.0 u ( 4.84 pt)  [alephuyg.fina | yodhuyg.init]
+      GAP (word-word) yüräki -> suçınur: bbox_gap= 171.0 u ( 4.79 pt) | baseline_zone_gap= 182.9 u ( 5.12 pt)  [yodhuyg | samekhuyg.init]
+      GAP (punct-adj) suçınur -> ••: bbox_gap= 135.0 u ( 3.78 pt) | baseline_zone_gap= 237.8 u ( 6.66 pt)  [reshuyg.fina | PunctuationTwoBars]
+      GAP (punct-adj) •• -> bütün: bbox_gap= 138.0 u ( 3.86 pt) | baseline_zone_gap= 138.0 u ( 3.86 pt)  [PunctuationTwoBars | peuyg.init_wawuyg.init]
+      GAP (word-word) bütün -> ät'öz: bbox_gap= 170.0 u ( 4.76 pt) | baseline_zone_gap= 170.0 u ( 4.76 pt)  [nunuyg.fina | alephuyg.init]
+
+Line 5:
+  [0] word  intä(sic)         : w=1609.0 u ( 45.05 pt), body_h= 286 u, L_glyph=alephuyg.fina, R_glyph=yodhuyg.init
+  [1] word  tär               : w= 915.0 u ( 25.62 pt), body_h= 382 u, L_glyph=reshuyg.fina, R_glyph=tawuyg.init
+  [2] word  aḳıp             : w=1452.0 u ( 40.66 pt), body_h= 640 u, L_glyph=peuyg.fina, R_glyph=alephuyg.init
+  [3] word  ünär              : w=1484.0 u ( 41.55 pt), body_h= 382 u, L_glyph=reshuyg.fina, R_glyph=alephuyg.init
+  [4] word  kün               : w=1444.0 u ( 40.43 pt), body_h= 376 u, L_glyph=nunuyg.fina, R_glyph=kaphuyg.init_wawuyg.init
+  [5] word  t(ä)ηri           : w=1467.0 u ( 41.08 pt), body_h= 394 u, L_glyph=yodhuyg.fina, R_glyph=tawuyg.init
+      GAP (word-word) intä(sic) -> tär: bbox_gap= 171.0 u ( 4.79 pt) | baseline_zone_gap= 171.0 u ( 4.79 pt)  [alephuyg.fina | tawuyg.init]
+      GAP (word-word) tär -> aḳıp: bbox_gap= 167.0 u ( 4.68 pt) | baseline_zone_gap= 269.8 u ( 7.55 pt)  [reshuyg.fina | alephuyg.init]
+      GAP (word-word) aḳıp -> ünär: bbox_gap= 206.0 u ( 5.77 pt) | baseline_zone_gap= 206.0 u ( 5.77 pt)  [peuyg.fina | alephuyg.init]
+      GAP (word-word) ünär -> kün: bbox_gap= 170.0 u ( 4.76 pt) | baseline_zone_gap= 272.8 u ( 7.64 pt)  [reshuyg.fina | kaphuyg.init_wawuyg.init]
+      GAP (word-word) kün -> t(ä)ηri: bbox_gap= 169.0 u ( 4.73 pt) | baseline_zone_gap= 169.0 u ( 4.73 pt)  [nunuyg.fina | tawuyg.init]
+
+======================================================================
+SCALE-INVARIANT REFERENCE HEIGHTS & STROKE THICKNESS
+======================================================================
+Muller: T_base=16.00 px (mean 18.52), H_x(above-base)=53.67 px, H_body(full std word)=74.16 px (median 75.00)
+Qocho : T_base=85.00 u, H_x(above-base)=228.71 u, H_body(full std word)=380.73 u (median 391.00)
+
+======================================================================
+MATCHED 22 NON-KASHIDA WORDS (112 ORTHOGRAPHIC LETTERS)
+======================================================================
+Muller: avg_word_width = 301.45 px | avg_char_width = 59.21 px  (W_char/H_body = 0.798, W_char/H_x = 1.103)
+Qocho : avg_word_width = 1523.09 u (42.65 pt) | avg_char_width = 299.18 u (8.38 pt)  (W_char/H_body = 0.786, W_char/H_x = 1.308)
+
+======================================================================
+1-TO-1 INTER-WORD GAP COMPARISON (NORMALIZED BY AVG CHAR WIDTH & WORD HEIGHT)
+======================================================================
+Line Pair                         | Muller(px) M/Wchar  M/Hbody  | Qocho(u)  Q/Wchar  Q/Hbody  | Q_zone(u) Qz/Wchar | Ratio (Q/M by Wchar)
+--------------------------------------------------------------------------------------------------------------------------------------------
+L0   baştıηı -> ülüş              |      31 px    0.524    0.418 |   170.0 u    0.568    0.447 |   181.9 u    0.608 |   1.09x
+L0   ülüş -> altı                 |      45 px    0.760    0.607 |   165.0 u    0.552    0.433 |   216.8 u    0.725 |   0.73x
+L1   toηa -> yaηa                 |      51 px    0.861    0.688 |   172.0 u    0.575    0.452 |   172.0 u    0.575 |   0.67x
+L1   yaηa -> täg                  |      45 px    0.760    0.607 |   170.0 u    0.568    0.447 |   170.0 u    0.568 |   0.75x
+L1   täg -> küç--lüg              |      39 px    0.659    0.526 |   175.0 u    0.585    0.460 |   175.0 u    0.585 |   0.89x
+L2   ärsär -> y(é)mä              |      47 px    0.794    0.634 |   169.0 u    0.565    0.444 |   271.8 u    0.908 |   0.71x
+L2   anta--oḳ -> tolp            |      45 px    0.760    0.607 |   169.0 u    0.565    0.444 |   234.0 u    0.782 |   0.74x
+L2   tolp -> marım                |      57 px    0.963    0.769 |   206.0 u    0.689    0.541 |   206.0 u    0.689 |   0.72x
+L3   ları -> ät'öz                |      13 px    0.220    0.175 |   171.0 u    0.572    0.449 |   182.9 u    0.611 |   2.60x
+L3   ät'öz -> läri                |      21 px    0.355    0.283 |   172.0 u    0.575    0.452 |   177.6 u    0.594 |   1.62x
+L3   läri -> barça--ḳoġşayur     |       5 px    0.084    0.067 |   169.0 u    0.565    0.444 |   180.9 u    0.605 |   6.69x
+L4   intä -> yüräki               |      35 px    0.591    0.472 |   173.0 u    0.578    0.454 |   173.0 u    0.578 |   0.98x
+L4   yüräki -> suçınur            |      25 px    0.422    0.337 |   171.0 u    0.572    0.449 |   182.9 u    0.612 |   1.35x
+L4   bütün -> ät'öz               |      29 px    0.490    0.391 |   170.0 u    0.568    0.447 |   170.0 u    0.568 |   1.16x
+L5   int* -> tär                  |      43 px    0.726    0.580 |   171.0 u    0.572    0.449 |   171.0 u    0.572 |   0.79x
+L5   tär -> aḳıp                 |      53 px    0.895    0.715 |   167.0 u    0.558    0.439 |   269.8 u    0.902 |   0.62x
+L5   aḳıp -> ünär                |      73 px    1.233    0.984 |   206.0 u    0.689    0.541 |   206.0 u    0.689 |   0.56x
+L5   ünär -> kün                  | (joined/••) --       --       |   170.0 u    0.568    0.447 |   272.8 u    0.912 | (Qocho only)
+L5   kün -> t(ä)ηri               | (joined/••) --       --       |   169.0 u    0.565    0.444 |   169.0 u    0.565 | (Qocho only)
+
+======================================================================
+AGGREGATE INTER-WORD SPACING SUMMARY
+======================================================================
+
+--- ALL 15 MATCHED GAPS ---
+  Muller raw (px) : mean=38.65, median=43.00, sd=16.84, CV=43.6%, range=[5, 73]
+  Qocho bbox (u)  : mean=174.47 (4.89 pt), median=171.00, sd=12.08, CV=6.9%, range=[165.0, 206.0]
+  Qocho zone (u)  : mean=196.57 (5.50 pt), median=181.90, sd=33.44, CV=17.0%, range=[170.0, 271.8]
+  Normalized Gap / Avg_Char_Width:
+    Muller          = 0.653 (median 0.726)
+    Qocho (bbox)    = 0.583 (median 0.572)  -> 0.894x Muller (median ratio 0.787x)
+    Qocho (zone)    = 0.657 (median 0.608) -> 1.007x Muller
+  Normalized Gap / Avg_Word_Width:
+    Muller          = 0.128 (median 0.143)
+    Qocho (bbox)    = 0.115 (median 0.112)  -> 0.894x Muller
+  Normalized Gap / Std_Word_Full_Height (H_body):
+    Muller          = 0.521 (median 0.580)
+    Qocho (bbox)    = 0.458 (median 0.449)  -> 0.879x Muller
+  Normalized Gap / Above_Baseline_Core_Height (H_x):
+    Muller          = 0.720 (median 0.801)
+    Qocho (bbox)    = 0.763 (median 0.748)  -> 1.059x Muller
+  Normalized Gap / Baseline_Ribbon_Thickness (T_base):
+    Muller          = 2.087
+    Qocho (bbox)    = 2.053
+
+--- 14 TRUE WORD-BOUNDARY GAPS (excl. intra-word ät'öz|läri) ---
+  Muller raw (px) : mean=39.75, median=44.00, sd=16.75, CV=42.1%, range=[5, 73]
+  Qocho bbox (u)  : mean=174.62 (4.89 pt), median=170.50, sd=12.46, CV=7.1%, range=[165.0, 206.0]
+  Qocho zone (u)  : mean=197.75 (5.54 pt), median=182.40, sd=34.17, CV=17.3%, range=[170.0, 271.8]
+  Normalized Gap / Avg_Char_Width:
+    Muller          = 0.671 (median 0.743)
+    Qocho (bbox)    = 0.584 (median 0.570)  -> 0.869x Muller (median ratio 0.767x)
+    Qocho (zone)    = 0.661 (median 0.610) -> 0.985x Muller
+  Normalized Gap / Avg_Word_Width:
+    Muller          = 0.132 (median 0.146)
+    Qocho (bbox)    = 0.115 (median 0.112)  -> 0.869x Muller
+  Normalized Gap / Std_Word_Full_Height (H_body):
+    Muller          = 0.536 (median 0.593)
+    Qocho (bbox)    = 0.459 (median 0.448)  -> 0.856x Muller
+  Normalized Gap / Above_Baseline_Core_Height (H_x):
+    Muller          = 0.741 (median 0.820)
+    Qocho (bbox)    = 0.764 (median 0.746)  -> 1.031x Muller
+  Normalized Gap / Baseline_Ribbon_Thickness (T_base):
+    Muller          = 2.146
+    Qocho (bbox)    = 2.054

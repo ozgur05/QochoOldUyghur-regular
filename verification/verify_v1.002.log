@@ -1,0 +1,153 @@
+
+=== File hashes (sha256) ===
+  3919aeea3ea2f13eea6ba863c27d6199d1be20234df1fa627c74722dddb14241  QochoOldUyghur-Regular-v1.001.ttf
+  1821e640c0869ef00f7556ecefe3d9af3249be5a191bfe43a3c4b9054893dbca  QochoOldUyghur-Regular-v1.001.otf
+  a457cd72e6e70340d7e75707a7e109e30ec3f729418267b03992fff8d4783dc9  QochoOldUyghur-Regular-v1.001-UFO.zip
+  ab004593f93dc41a275c18cfa09d2c29e97edd1f502abee708eee12c54fac232  QochoOldUyghur-Regular-v1.002.ttf
+  1a1997f165e7810237b7167d751c55ae54e298064dfd46bbe1383b0aca951b56  QochoOldUyghur-Regular-v1.002.otf
+  29cc7449d092e4dafc4ff9a747ea27e015bb8cc4c8a8b8e17425856be9015f6e  QochoOldUyghur-Regular-v1.002-UFO.zip
+
+=== .TTF  QochoOldUyghur-Regular-v1.001.ttf  vs  QochoOldUyghur-Regular-v1.002.ttf ===
+  PASS  cmap U+0020 -> space
+  PASS  v1.001 hmtx space = (200, 0) (baseline 200)
+  PASS  v1.002 hmtx space = (145, 0) (target 145)
+  PASS  cmap U+00A0 -> uni00A0
+  PASS  v1.001 hmtx uni00A0 = (200, 0) (baseline 200)
+  PASS  v1.002 hmtx uni00A0 = (145, 0) (target 145)
+  PASS  same table set: ['GDEF', 'GPOS', 'GSUB', 'OS/2', 'cmap', 'glyf', 'head', 'hhea', 'hmtx', 'loca', 'maxp', 'name', 'post']
+  byte-identical tables: ['GDEF', 'GPOS', 'GSUB', 'OS/2', 'cmap', 'glyf', 'hhea', 'loca', 'maxp', 'post']
+  tables with byte changes: ['head', 'hmtx', 'name']
+  PASS  only allowed tables changed (['CFF ', 'head', 'hmtx', 'name'])
+  PASS  table 'glyf' byte-identical
+  PASS  table 'loca' byte-identical
+  PASS  table 'cmap' byte-identical
+  PASS  table 'GSUB' byte-identical
+  PASS  table 'GPOS' byte-identical
+  PASS  table 'GDEF' byte-identical
+  PASS  table 'OS/2' byte-identical
+  PASS  table 'post' byte-identical
+  PASS  table 'maxp' byte-identical
+  PASS  table 'hhea' byte-identical
+  PASS  head fields changed: ['checkSumAdjustment', 'fontRevision', 'modified']
+  PASS  head.fontRevision = 1.00200
+  PASS  same name records
+  PASS  name (3, 1, 0, 0): '1.001;QOCHO;QochoOldUyghur-Regular' -> '1.002;QOCHO;QochoOldUyghur-Regular'
+  PASS  name (3, 3, 1, 1033): '1.001;QOCHO;QochoOldUyghur-Regular' -> '1.002;QOCHO;QochoOldUyghur-Regular'
+  PASS  name (5, 1, 0, 0): 'Version 1.001' -> 'Version 1.002'
+  PASS  name (5, 3, 1, 1033): 'Version 1.001' -> 'Version 1.002'
+  PASS  glyph order identical (109 glyphs)
+  PASS  hmtx differs only for ['space', 'uni00A0']
+  PASS  drawn outlines identical for all 109 glyphs (diffs: [])
+  PASS  compiled glyf data identical for all glyphs (diffs: [])
+  PASS  [protected] peuyg.fina: hmtx (advance, LSB) (515, 49) unchanged
+  PASS  [protected] peuyg.fina: outline / Bezier control points unchanged
+  PASS  [protected] peuyg.fina: glyf bytes sha256 9cc9b4da8922ed45… identical; bbox=(49,0,519,484) RSB=-4
+  PASS  [protected] peuyg.fina: GDEF class 1 unchanged
+  PASS  [protected] kaphuyg.fina_leshuyg.fina: hmtx (advance, LSB) (604, 42) unchanged
+  PASS  [protected] kaphuyg.fina_leshuyg.fina: outline / Bezier control points unchanged
+  PASS  [protected] kaphuyg.fina_leshuyg.fina: glyf bytes sha256 574cb23bf6b442ce… identical; bbox=(42,-245,609,240) RSB=-5
+  PASS  [protected] kaphuyg.fina_leshuyg.fina: GDEF class 2 unchanged
+  PASS  [protected] peuyg.fina_leshuyg.fina: hmtx (advance, LSB) (612, 37) unchanged
+  PASS  [protected] peuyg.fina_leshuyg.fina: outline / Bezier control points unchanged
+  PASS  [protected] peuyg.fina_leshuyg.fina: glyf bytes sha256 c3d430f4de41e0e3… identical; bbox=(37,-231,617,239) RSB=-5
+  PASS  [protected] peuyg.fina_leshuyg.fina: GDEF class 2 unchanged
+  PASS  [protected] GSUB (substitutions, anchors, positioning) byte-identical
+  PASS  [protected] GPOS (substitutions, anchors, positioning) byte-identical
+  PASS  [protected] GDEF (substitutions, anchors, positioning) byte-identical
+
+=== .OTF  QochoOldUyghur-Regular-v1.001.otf  vs  QochoOldUyghur-Regular-v1.002.otf ===
+  PASS  cmap U+0020 -> space
+  PASS  v1.001 hmtx space = (200, 0) (baseline 200)
+  PASS  v1.002 hmtx space = (145, 0) (target 145)
+  PASS  cmap U+00A0 -> uni00A0
+  PASS  v1.001 hmtx uni00A0 = (200, 0) (baseline 200)
+  PASS  v1.002 hmtx uni00A0 = (145, 0) (target 145)
+  PASS  v1.002 CFF charstring uni00A0 width = 145
+  PASS  v1.002 CFF charstring space width = 145
+  PASS  same table set: ['CFF ', 'GDEF', 'GPOS', 'GSUB', 'OS/2', 'cmap', 'head', 'hhea', 'hmtx', 'maxp', 'name', 'post']
+  byte-identical tables: ['GDEF', 'GPOS', 'GSUB', 'OS/2', 'cmap', 'hhea', 'maxp', 'post']
+  tables with byte changes: ['CFF ', 'head', 'hmtx', 'name']
+  PASS  only allowed tables changed (['CFF ', 'head', 'hmtx', 'name'])
+  PASS  table 'cmap' byte-identical
+  PASS  table 'GSUB' byte-identical
+  PASS  table 'GPOS' byte-identical
+  PASS  table 'GDEF' byte-identical
+  PASS  table 'OS/2' byte-identical
+  PASS  table 'post' byte-identical
+  PASS  table 'maxp' byte-identical
+  PASS  table 'hhea' byte-identical
+  PASS  head fields changed: ['checkSumAdjustment', 'fontRevision', 'modified']
+  PASS  head.fontRevision = 1.00200
+  PASS  same name records
+  PASS  name (3, 1, 0, 0): '1.001;QOCHO;QochoOldUyghur-Regular' -> '1.002;QOCHO;QochoOldUyghur-Regular'
+  PASS  name (3, 3, 1, 1033): '1.001;QOCHO;QochoOldUyghur-Regular' -> '1.002;QOCHO;QochoOldUyghur-Regular'
+  PASS  name (5, 1, 0, 0): 'Version 1.001' -> 'Version 1.002'
+  PASS  name (5, 3, 1, 1033): 'Version 1.001' -> 'Version 1.002'
+  PASS  glyph order identical (109 glyphs)
+  PASS  hmtx differs only for ['space', 'uni00A0']
+  PASS  drawn outlines identical for all 109 glyphs (diffs: [])
+  PASS  CFF charstrings differ only for ['space', 'uni00A0']
+  PASS  CFF TopDict FontBBox unchanged
+  PASS  CFF TopDict FullName unchanged
+  PASS  CFF TopDict FamilyName unchanged
+  PASS  CFF TopDict Weight unchanged
+  PASS  CFF TopDict isFixedPitch unchanged
+  PASS  CFF TopDict UnderlinePosition unchanged
+  PASS  CFF Private BlueValues unchanged
+  PASS  CFF Private OtherBlues unchanged
+  PASS  CFF Private StdHW unchanged
+  PASS  CFF Private StdVW unchanged
+  PASS  CFF Private defaultWidthX unchanged
+  PASS  CFF Private nominalWidthX unchanged
+  PASS  [protected] peuyg.fina: hmtx (advance, LSB) (515, 49) unchanged
+  PASS  [protected] peuyg.fina: outline / Bezier control points unchanged
+  PASS  [protected] peuyg.fina: GDEF class 1 unchanged
+  PASS  [protected] kaphuyg.fina_leshuyg.fina: hmtx (advance, LSB) (604, 42) unchanged
+  PASS  [protected] kaphuyg.fina_leshuyg.fina: outline / Bezier control points unchanged
+  PASS  [protected] kaphuyg.fina_leshuyg.fina: GDEF class 2 unchanged
+  PASS  [protected] peuyg.fina_leshuyg.fina: hmtx (advance, LSB) (612, 37) unchanged
+  PASS  [protected] peuyg.fina_leshuyg.fina: outline / Bezier control points unchanged
+  PASS  [protected] peuyg.fina_leshuyg.fina: GDEF class 2 unchanged
+  PASS  [protected] GSUB (substitutions, anchors, positioning) byte-identical
+  PASS  [protected] GPOS (substitutions, anchors, positioning) byte-identical
+  PASS  [protected] GDEF (substitutions, anchors, positioning) byte-identical
+
+=== HarfBuzz 0.56.0 RTL shaping, script Ougr (.ttf) ===
+  PASS  corpus[0] 23 glyphs, 2 spaces: identical glyphs/clusters/offsets, run width 6295 -> 6185 (= -55 x 2), .notdef=0
+  PASS  corpus[1] 24 glyphs, 3 spaces: identical glyphs/clusters/offsets, run width 8626 -> 8461 (= -55 x 3), .notdef=0
+  PASS  corpus[2] 32 glyphs, 3 spaces: identical glyphs/clusters/offsets, run width 9368 -> 9203 (= -55 x 3), .notdef=0
+  PASS  corpus[3] 38 glyphs, 3 spaces: identical glyphs/clusters/offsets, run width 10551 -> 10386 (= -55 x 3), .notdef=0
+  PASS  corpus[4] 32 glyphs, 3 spaces: identical glyphs/clusters/offsets, run width 9913 -> 9748 (= -55 x 3), .notdef=0
+  PASS  corpus[5] 31 glyphs, 5 spaces: identical glyphs/clusters/offsets, run width 9566 -> 9291 (= -55 x 5), .notdef=0
+  PASS  corpus[6] 67 glyphs, 18 spaces: identical glyphs/clusters/offsets, run width 26168 -> 25178 (= -55 x 18), .notdef=0
+  PASS  corpus[7] 44 glyphs, 14 spaces: identical glyphs/clusters/offsets, run width 12912 -> 12142 (= -55 x 14), .notdef=0, 2 hidden ZWJ/ZWNJ (zero advance, unchanged)
+  PASS  corpus[8] 35 glyphs, 17 spaces: identical glyphs/clusters/offsets, run width 13415 -> 12480 (= -55 x 17), .notdef=0
+  PASS  corpus[9] 71 glyphs, 17 spaces: identical glyphs/clusters/offsets, run width 24096 -> 23161 (= -55 x 17), .notdef=0
+  shaped 397 glyphs incl. 85 space glyphs
+
+=== HarfBuzz 0.56.0 RTL shaping, script Ougr (.otf) ===
+  PASS  corpus[0] 23 glyphs, 2 spaces: identical glyphs/clusters/offsets, run width 6295 -> 6185 (= -55 x 2), .notdef=0
+  PASS  corpus[1] 24 glyphs, 3 spaces: identical glyphs/clusters/offsets, run width 8626 -> 8461 (= -55 x 3), .notdef=0
+  PASS  corpus[2] 32 glyphs, 3 spaces: identical glyphs/clusters/offsets, run width 9368 -> 9203 (= -55 x 3), .notdef=0
+  PASS  corpus[3] 38 glyphs, 3 spaces: identical glyphs/clusters/offsets, run width 10551 -> 10386 (= -55 x 3), .notdef=0
+  PASS  corpus[4] 32 glyphs, 3 spaces: identical glyphs/clusters/offsets, run width 9913 -> 9748 (= -55 x 3), .notdef=0
+  PASS  corpus[5] 31 glyphs, 5 spaces: identical glyphs/clusters/offsets, run width 9566 -> 9291 (= -55 x 5), .notdef=0
+  PASS  corpus[6] 67 glyphs, 18 spaces: identical glyphs/clusters/offsets, run width 26168 -> 25178 (= -55 x 18), .notdef=0
+  PASS  corpus[7] 44 glyphs, 14 spaces: identical glyphs/clusters/offsets, run width 12912 -> 12142 (= -55 x 14), .notdef=0, 2 hidden ZWJ/ZWNJ (zero advance, unchanged)
+  PASS  corpus[8] 35 glyphs, 17 spaces: identical glyphs/clusters/offsets, run width 13415 -> 12480 (= -55 x 17), .notdef=0
+  PASS  corpus[9] 71 glyphs, 17 spaces: identical glyphs/clusters/offsets, run width 24096 -> 23161 (= -55 x 17), .notdef=0
+  shaped 397 glyphs incl. 85 space glyphs
+
+=== UFO source  v1.001-UFO.zip vs v1.002-UFO.zip (and unpacked directory) ===
+  PASS  same 115 entries in same order
+  PASS  changed UFO files: ['QochoOldUyghur-Regular.ufo/fontinfo.plist', 'QochoOldUyghur-Regular.ufo/glyphs/space.glif', 'QochoOldUyghur-Regular.ufo/glyphs/uni00A_0.glif']
+    fontinfo.plist: '<integer>1</integer>' -> '<integer>2</integer>'
+    space.glif: '<advance width="200"/>' -> '<advance width="145"/>'
+    uni00A_0.glif: '<advance width="200"/>' -> '<advance width="145"/>'
+  PASS  unpacked v1.002-UFO directory matches the zip (115 files)
+  PASS  [protected] UFO peuyg.fina.glif byte-identical (sha256 10becc1f2c96ad92…)
+  PASS  [protected] UFO kaphuyg.fina_leshuyg.fina.glif byte-identical (sha256 8148bd5e3ba18489…)
+  PASS  [protected] UFO peuyg.fina_leshuyg.fina.glif byte-identical (sha256 30d47876476bc16f…)
+
+=== RESULT ===
+  ALL CHECKS PASSED — v1.002 differs from v1.001 only in U+0020/U+00A0 advance width (200 -> 145) and version metadata.

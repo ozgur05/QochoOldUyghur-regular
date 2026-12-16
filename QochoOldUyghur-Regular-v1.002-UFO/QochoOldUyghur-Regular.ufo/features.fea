@@ -1,0 +1,411 @@
+languagesystem DFLT dflt;
+languagesystem ougr dflt;
+
+# GDEF Glyph Classes (Base, Ligature, Mark)
+@GDEF_BASE = [
+  uni0640 alephuyg bethuyg gimelHethuyg wawuyg zayinuyg finalHethuyg yodhuyg
+  kaphuyg lamedhuyg memuyg nunuyg samekhuyg peuyg sadheuyg reshuyg shinuyg
+  tawuyg leshuyg kaphuyg.alt
+  alephuyg.init alephuyg.medi alephuyg.fina
+  bethuyg.init bethuyg.medi bethuyg.fina
+  gimelHethuyg.init gimelHethuyg.medi gimelHethuyg.fina
+  wawuyg.init wawuyg.medi wawuyg.fina
+  zayinuyg.fina finalHethuyg.fina
+  yodhuyg.init yodhuyg.medi yodhuyg.fina
+  kaphuyg.init kaphuyg.medi kaphuyg.fina
+  lamedhuyg.init lamedhuyg.medi lamedhuyg.fina
+  memuyg.init memuyg.medi memuyg.fina
+  nunuyg.init nunuyg.medi nunuyg.fina
+  samekhuyg.init samekhuyg.medi samekhuyg.fina
+  peuyg.init peuyg.medi peuyg.fina
+  sadheuyg.init sadheuyg.medi sadheuyg.fina
+  reshuyg.init reshuyg.medi reshuyg.fina
+  shinuyg.init shinuyg.medi shinuyg.fina
+  tawuyg.init tawuyg.medi tawuyg.fina
+  leshuyg.init leshuyg.medi leshuyg.fina
+  PunctuationBar PunctuationTwoBars PunctuationTwoDots PunctuationFourDots u10AF2 uni25CC
+];
+@GDEF_LIGA = [
+  gimelHethtwodotsaboveuyg
+  kaphuyg_leshuyg kaphuyg.init_leshuyg.init kaphuyg.medi_leshuyg.medi kaphuyg.fina_leshuyg.fina
+  kaphuyg_wawuyg kaphuyg.init_wawuyg.init kaphuyg.medi_wawuyg.medi kaphuyg.medi_wawuyg.medi.alt kaphuyg.fina_wawuyg.fina
+  memuyg_leshuyg memuyg.init_leshuyg.init memuyg.medi_leshuyg.medi memuyg.fina_leshuyg.fina
+  peuyg_leshuyg peuyg.init_leshuyg.init peuyg.medi_leshuyg.medi peuyg.fina_leshuyg.fina
+  peuyg_wawuyg peuyg.init_wawuyg.init peuyg.medi_wawuyg.medi peuyg.fina_wawuyg.fina
+];
+@GDEF_MARK = [dotaboveuyg dotbelowuyg twodotsaboveuyg twodotsbelowuyg];
+
+table GDEF {
+  GlyphClassDef @GDEF_BASE, @GDEF_LIGA, @GDEF_MARK, ;
+} GDEF;
+
+# Noto Serif Old Uyghur Joining & Connection Rules (Qocho v0.960 — 109 Slots)
+@KAPH_PE_NON_LEFT = [kaphuyg.init kaphuyg.medi peuyg.init peuyg.medi];
+@ALL_MEDI = [alephuyg.medi bethuyg.medi gimelHethuyg.medi wawuyg.medi yodhuyg.medi kaphuyg.medi lamedhuyg.medi memuyg.medi nunuyg.medi samekhuyg.medi peuyg.medi sadheuyg.medi reshuyg.medi shinuyg.medi tawuyg.medi leshuyg.medi];
+@ALL_INIT = [alephuyg.init bethuyg.init gimelHethuyg.init wawuyg.init yodhuyg.init kaphuyg.init lamedhuyg.init memuyg.init nunuyg.init samekhuyg.init peuyg.init sadheuyg.init reshuyg.init shinuyg.init tawuyg.init leshuyg.init];
+@ALL_FINA = [alephuyg.fina bethuyg.fina gimelHethuyg.fina wawuyg.fina yodhuyg.fina kaphuyg.fina lamedhuyg.fina memuyg.fina nunuyg.fina samekhuyg.fina peuyg.fina sadheuyg.fina reshuyg.fina shinuyg.fina tawuyg.fina leshuyg.fina zayinuyg.fina finalHethuyg.fina];
+@ALL_ISOL = [alephuyg bethuyg gimelHethuyg wawuyg yodhuyg kaphuyg lamedhuyg memuyg nunuyg samekhuyg peuyg sadheuyg reshuyg shinuyg tawuyg leshuyg zayinuyg finalHethuyg];
+
+lookup break_after_kaph_pe_medi {
+  lookupflag RightToLeft IgnoreMarks;
+  sub @ALL_MEDI by @ALL_INIT;
+} break_after_kaph_pe_medi;
+
+lookup break_after_kaph_pe_fina {
+  lookupflag RightToLeft IgnoreMarks;
+  sub @ALL_FINA by @ALL_ISOL;
+} break_after_kaph_pe_fina;
+
+lookup aleph_to_isol {
+  sub alephuyg.medi by alephuyg;
+  sub alephuyg.fina by alephuyg;
+} aleph_to_isol;
+
+feature aalt {
+  feature init;
+  feature medi;
+  feature fina;
+  feature salt;
+} aalt;
+
+feature init {
+  sub alephuyg by alephuyg.init;
+  sub bethuyg by bethuyg.init;
+  sub gimelHethuyg by gimelHethuyg.init;
+  sub wawuyg by wawuyg.init;
+  sub yodhuyg by yodhuyg.init;
+  sub kaphuyg by kaphuyg.init;
+  sub lamedhuyg by lamedhuyg.init;
+  sub memuyg by memuyg.init;
+  sub nunuyg by nunuyg.init;
+  sub samekhuyg by samekhuyg.init;
+  sub peuyg by peuyg.init;
+  sub sadheuyg by sadheuyg.init;
+  sub reshuyg by reshuyg.init;
+  sub shinuyg by shinuyg.init;
+  sub tawuyg by tawuyg.init;
+  sub leshuyg by leshuyg.init;
+} init;
+
+feature medi {
+  sub alephuyg by alephuyg.medi;
+  sub bethuyg by bethuyg.medi;
+  sub gimelHethuyg by gimelHethuyg.medi;
+  sub wawuyg by wawuyg.medi;
+  sub yodhuyg by yodhuyg.medi;
+  sub kaphuyg by kaphuyg.medi;
+  sub lamedhuyg by lamedhuyg.medi;
+  sub memuyg by memuyg.medi;
+  sub nunuyg by nunuyg.medi;
+  sub samekhuyg by samekhuyg.medi;
+  sub peuyg by peuyg.medi;
+  sub sadheuyg by sadheuyg.medi;
+  sub reshuyg by reshuyg.medi;
+  sub shinuyg by shinuyg.medi;
+  sub tawuyg by tawuyg.medi;
+  sub leshuyg by leshuyg.medi;
+} medi;
+
+feature fina {
+  sub alephuyg by alephuyg.fina;
+  sub bethuyg by bethuyg.fina;
+  sub gimelHethuyg by gimelHethuyg.fina;
+  sub wawuyg by wawuyg.fina;
+  sub yodhuyg by yodhuyg.fina;
+  sub kaphuyg by kaphuyg.fina;
+  sub lamedhuyg by lamedhuyg.fina;
+  sub memuyg by memuyg.fina;
+  sub nunuyg by nunuyg.fina;
+  sub samekhuyg by samekhuyg.fina;
+  sub peuyg by peuyg.fina;
+  sub sadheuyg by sadheuyg.fina;
+  sub reshuyg by reshuyg.fina;
+  sub shinuyg by shinuyg.fina;
+  sub tawuyg by tawuyg.fina;
+  sub leshuyg by leshuyg.fina;
+  sub zayinuyg by zayinuyg.fina;
+  sub finalHethuyg by finalHethuyg.fina;
+} fina;
+
+feature rclt {
+  sub peuyg.medi alephuyg.medi' lookup aleph_to_isol;
+  sub [peuyg.init peuyg.medi kaphuyg.init] alephuyg.fina' lookup aleph_to_isol;
+} rclt;
+
+feature rlig {
+  lookup rlig_ligatures {
+    lookupflag RightToLeft IgnoreMarks;
+    sub kaphuyg.init leshuyg.fina by kaphuyg_leshuyg;
+    sub kaphuyg.init leshuyg.medi by kaphuyg.init_leshuyg.init;
+    sub kaphuyg.init wawuyg.fina by kaphuyg_wawuyg;
+    sub kaphuyg.init wawuyg.medi by kaphuyg.init_wawuyg.init;
+    sub kaphuyg.medi leshuyg.fina by kaphuyg.fina_leshuyg.fina;
+    sub kaphuyg.medi leshuyg.medi by kaphuyg.medi_leshuyg.medi;
+    sub kaphuyg.medi wawuyg.fina by kaphuyg.fina_wawuyg.fina;
+    sub kaphuyg.medi wawuyg.medi by kaphuyg.medi_wawuyg.medi.alt;
+    sub memuyg.init leshuyg.fina by memuyg_leshuyg;
+    sub memuyg.init leshuyg.medi by memuyg.init_leshuyg.init;
+    sub memuyg.medi leshuyg.fina by memuyg.fina_leshuyg.fina;
+    sub memuyg.medi leshuyg.medi by memuyg.medi_leshuyg.medi;
+    sub peuyg.init leshuyg.fina by peuyg_leshuyg;
+    sub peuyg.init leshuyg.medi by peuyg.init_leshuyg.init;
+    sub peuyg.init wawuyg.fina by peuyg_wawuyg;
+    sub peuyg.init wawuyg.medi by peuyg.init_wawuyg.init;
+    sub peuyg.medi leshuyg.fina by peuyg.fina_leshuyg.fina;
+    sub peuyg.medi leshuyg.medi by peuyg.medi_leshuyg.medi;
+    sub peuyg.medi wawuyg.fina by peuyg.fina_wawuyg.fina;
+    sub peuyg.medi wawuyg.medi by peuyg.medi_wawuyg.medi;
+  } rlig_ligatures;
+
+  lookup rlig_kaph_pe_break {
+    lookupflag RightToLeft IgnoreMarks;
+    sub @KAPH_PE_NON_LEFT @ALL_MEDI' lookup break_after_kaph_pe_medi;
+    sub @KAPH_PE_NON_LEFT @ALL_FINA' lookup break_after_kaph_pe_fina;
+  } rlig_kaph_pe_break;
+} rlig;
+
+feature salt {
+  sub kaphuyg.fina by kaphuyg.alt;
+} salt;
+
+feature dlig {
+  lookupflag IgnoreMarks;
+  sub kaphuyg leshuyg by kaphuyg_leshuyg;
+  sub kaphuyg wawuyg by kaphuyg_wawuyg;
+  sub memuyg leshuyg by memuyg_leshuyg;
+  sub peuyg leshuyg by peuyg_leshuyg;
+  sub peuyg wawuyg by peuyg_wawuyg;
+  sub kaphuyg.init leshuyg.init by kaphuyg.init_leshuyg.init;
+  sub kaphuyg.init wawuyg.init by kaphuyg.init_wawuyg.init;
+  sub kaphuyg.medi leshuyg.medi by kaphuyg.medi_leshuyg.medi;
+  sub kaphuyg.medi wawuyg.medi by kaphuyg.medi_wawuyg.medi;
+  sub memuyg.init leshuyg.init by memuyg.init_leshuyg.init;
+  sub memuyg.medi leshuyg.medi by memuyg.medi_leshuyg.medi;
+  sub peuyg.init leshuyg.init by peuyg.init_leshuyg.init;
+  sub peuyg.init wawuyg.init by peuyg.init_wawuyg.init;
+  sub peuyg.medi leshuyg.medi by peuyg.medi_leshuyg.medi;
+  sub peuyg.medi wawuyg.medi by peuyg.medi_wawuyg.medi;
+  sub kaphuyg.fina leshuyg.fina by kaphuyg.fina_leshuyg.fina;
+  sub kaphuyg.fina wawuyg.fina by kaphuyg.fina_wawuyg.fina;
+  sub memuyg.fina leshuyg.fina by memuyg.fina_leshuyg.fina;
+  sub peuyg.fina leshuyg.fina by peuyg.fina_leshuyg.fina;
+  sub peuyg.fina wawuyg.fina by peuyg.fina_wawuyg.fina;
+} dlig;
+
+feature dist {
+  lookup dist_after_kaph_pe {
+    pos @KAPH_PE_NON_LEFT [gimelHethuyg gimelHethuyg.init]' <0 0 134 0>;
+    pos @KAPH_PE_NON_LEFT [memuyg samekhuyg samekhuyg.init shinuyg shinuyg.init]' <0 0 179 0>;
+  } dist_after_kaph_pe;
+} dist;
+
+# ==== Mark Positioning (abvm / blwm / mark) ====
+markClass dotaboveuyg <anchor 193 410> @MARK_ABOVE;
+markClass twodotsaboveuyg <anchor 250 410> @MARK_ABOVE;
+markClass dotbelowuyg <anchor 218 -10> @MARK_BELOW;
+markClass twodotsbelowuyg <anchor 287 -10> @MARK_BELOW;
+
+lookup mark_above_base {
+  pos base uni0640 <anchor 190 326> mark @MARK_ABOVE;
+  pos base gimelHethtwodotsaboveuyg <anchor 174 509> mark @MARK_ABOVE;
+  pos base kaphuyg_leshuyg <anchor 308 326> mark @MARK_ABOVE;
+  pos base kaphuyg_wawuyg <anchor 302 326> mark @MARK_ABOVE;
+  pos base bethuyg <anchor 367 326> mark @MARK_ABOVE;
+  pos base gimelHethuyg <anchor 174 326> mark @MARK_ABOVE;
+  pos base wawuyg <anchor 230 326> mark @MARK_ABOVE;
+  pos base zayinuyg <anchor 154 327> mark @MARK_ABOVE;
+  pos base finalHethuyg <anchor 392 326> mark @MARK_ABOVE;
+  pos base yodhuyg <anchor 198 326> mark @MARK_ABOVE;
+  pos base kaphuyg <anchor 386 326> mark @MARK_ABOVE;
+  pos base lamedhuyg <anchor 287 631> mark @MARK_ABOVE;
+  pos base memuyg <anchor 240 326> mark @MARK_ABOVE;
+  pos base nunuyg <anchor 324 326> mark @MARK_ABOVE;
+  pos base samekhuyg <anchor 198 326> mark @MARK_ABOVE;
+  pos base peuyg <anchor 271 557> mark @MARK_ABOVE;
+  pos base sadheuyg <anchor 376 326> mark @MARK_ABOVE;
+  pos base reshuyg <anchor 202 329> mark @MARK_ABOVE;
+  pos base shinuyg <anchor 218 326> mark @MARK_ABOVE;
+  pos base tawuyg <anchor 400 332> mark @MARK_ABOVE;
+  pos base leshuyg <anchor 144 334> mark @MARK_ABOVE;
+  pos base alephuyg.init <anchor 106 326> mark @MARK_ABOVE;
+  pos base alephuyg.medi <anchor 80 326> mark @MARK_ABOVE;
+  pos base bethuyg.init <anchor 160 326> mark @MARK_ABOVE;
+  pos base bethuyg.medi <anchor 162 326> mark @MARK_ABOVE;
+  pos base gimelHethuyg.init <anchor 122 326> mark @MARK_ABOVE;
+  pos base gimelHethuyg.medi <anchor 126 326> mark @MARK_ABOVE;
+  pos base kaphuyg.init <anchor 18 326> mark @MARK_ABOVE;
+  pos base kaphuyg.medi <anchor 27 326> mark @MARK_ABOVE;
+  pos base lamedhuyg.init <anchor 218 610> mark @MARK_ABOVE;
+  pos base lamedhuyg.medi <anchor 146 640> mark @MARK_ABOVE;
+  pos base leshuyg.init <anchor 130 326> mark @MARK_ABOVE;
+  pos base leshuyg.medi <anchor 145 326> mark @MARK_ABOVE;
+  pos base memuyg.init <anchor 32 326> mark @MARK_ABOVE;
+  pos base memuyg.medi <anchor 140 326> mark @MARK_ABOVE;
+  pos base nunuyg.init <anchor 82 326> mark @MARK_ABOVE;
+  pos base nunuyg.medi <anchor 94 326> mark @MARK_ABOVE;
+  pos base peuyg.init <anchor 22 329> mark @MARK_ABOVE;
+  pos base peuyg.medi <anchor 20 326> mark @MARK_ABOVE;
+  pos base reshuyg.init <anchor 125 326> mark @MARK_ABOVE;
+  pos base reshuyg.medi <anchor 131 326> mark @MARK_ABOVE;
+  pos base sadheuyg.init <anchor 151 326> mark @MARK_ABOVE;
+  pos base sadheuyg.medi <anchor 129 326> mark @MARK_ABOVE;
+  pos base samekhuyg.init <anchor 145 326> mark @MARK_ABOVE;
+  pos base samekhuyg.medi <anchor 161 326> mark @MARK_ABOVE;
+  pos base shinuyg.init <anchor 144 326> mark @MARK_ABOVE;
+  pos base shinuyg.medi <anchor 150 326> mark @MARK_ABOVE;
+  pos base tawuyg.init <anchor 164 326> mark @MARK_ABOVE;
+  pos base tawuyg.medi <anchor 182 334> mark @MARK_ABOVE;
+  pos base wawuyg.init <anchor 118 326> mark @MARK_ABOVE;
+  pos base wawuyg.medi <anchor 120 326> mark @MARK_ABOVE;
+  pos base yodhuyg.init <anchor 149 326> mark @MARK_ABOVE;
+  pos base yodhuyg.medi <anchor 129 326> mark @MARK_ABOVE;
+  pos base kaphuyg.fina_leshuyg.fina <anchor 326 326> mark @MARK_ABOVE;
+  pos base kaphuyg.fina_wawuyg.fina <anchor 307 326> mark @MARK_ABOVE;
+  pos base kaphuyg.init_leshuyg.init <anchor 274 326> mark @MARK_ABOVE;
+  pos base kaphuyg.medi_leshuyg.medi <anchor 262 326> mark @MARK_ABOVE;
+  pos base kaphuyg.medi_wawuyg.medi <anchor 273 326> mark @MARK_ABOVE;
+  pos base alephuyg <anchor 392 326> mark @MARK_ABOVE;
+  pos base alephuyg.fina <anchor 394 326> mark @MARK_ABOVE;
+  pos base bethuyg.fina <anchor 366 326> mark @MARK_ABOVE;
+  pos base finalHethuyg.fina <anchor 396 328> mark @MARK_ABOVE;
+  pos base gimelHethuyg.fina <anchor 183 326> mark @MARK_ABOVE;
+  pos base kaphuyg.alt <anchor 154 554> mark @MARK_ABOVE;
+  pos base kaphuyg.fina <anchor 394 326> mark @MARK_ABOVE;
+  pos base lamedhuyg.fina <anchor 291 634> mark @MARK_ABOVE;
+  pos base leshuyg.fina <anchor 146 326> mark @MARK_ABOVE;
+  pos base memuyg.fina <anchor 134 350> mark @MARK_ABOVE;
+  pos base nunuyg.fina <anchor 328 326> mark @MARK_ABOVE;
+  pos base peuyg.fina <anchor 284 554> mark @MARK_ABOVE;
+  pos base reshuyg.fina <anchor 223 330> mark @MARK_ABOVE;
+  pos base sadheuyg.fina <anchor 240 326> mark @MARK_ABOVE;
+  pos base samekhuyg.fina <anchor 174 326> mark @MARK_ABOVE;
+  pos base shinuyg.fina <anchor 226 326> mark @MARK_ABOVE;
+  pos base tawuyg.fina <anchor 286 383> mark @MARK_ABOVE;
+  pos base wawuyg.fina <anchor 232 326> mark @MARK_ABOVE;
+  pos base yodhuyg.fina <anchor 201 326> mark @MARK_ABOVE;
+  pos base zayinuyg.fina <anchor 150 326> mark @MARK_ABOVE;
+  pos base memuyg_leshuyg <anchor 298 326> mark @MARK_ABOVE;
+  pos base memuyg.fina_leshuyg.fina <anchor 306 334> mark @MARK_ABOVE;
+  pos base memuyg.init_leshuyg.init <anchor 302 326> mark @MARK_ABOVE;
+  pos base peuyg_leshuyg <anchor 324 326> mark @MARK_ABOVE;
+  pos base peuyg.fina_leshuyg.fina <anchor 327 326> mark @MARK_ABOVE;
+  pos base peuyg.init_leshuyg.init <anchor 254 326> mark @MARK_ABOVE;
+  pos base peuyg.fina_wawuyg.fina <anchor 307 326> mark @MARK_ABOVE;
+  pos base peuyg.init_wawuyg.init <anchor 268 326> mark @MARK_ABOVE;
+  pos base peuyg_wawuyg <anchor 299 326> mark @MARK_ABOVE;
+  pos base memuyg.medi_leshuyg.medi <anchor 301 326> mark @MARK_ABOVE;
+  pos base peuyg.medi_leshuyg.medi <anchor 262 326> mark @MARK_ABOVE;
+  pos base peuyg.medi_wawuyg.medi <anchor 274 326> mark @MARK_ABOVE;
+  pos base kaphuyg.medi_wawuyg.medi.alt <anchor 271 326> mark @MARK_ABOVE;
+  pos base kaphuyg.init_wawuyg.init <anchor 279 326> mark @MARK_ABOVE;
+  pos base uni25CC <anchor 330 669> mark @MARK_ABOVE;
+} mark_above_base;
+
+lookup mark_below_base {
+  pos base uni0640 <anchor 190 -30> mark @MARK_BELOW;
+  pos base gimelHethtwodotsaboveuyg <anchor 174 -196> mark @MARK_BELOW;
+  pos base kaphuyg_leshuyg <anchor 308 -277> mark @MARK_BELOW;
+  pos base kaphuyg_wawuyg <anchor 302 -129> mark @MARK_BELOW;
+  pos base bethuyg <anchor 367 -57> mark @MARK_BELOW;
+  pos base gimelHethuyg <anchor 174 -196> mark @MARK_BELOW;
+  pos base wawuyg <anchor 230 -30> mark @MARK_BELOW;
+  pos base zayinuyg <anchor 154 -60> mark @MARK_BELOW;
+  pos base finalHethuyg <anchor 392 -47> mark @MARK_BELOW;
+  pos base yodhuyg <anchor 198 -76> mark @MARK_BELOW;
+  pos base kaphuyg <anchor 386 -69> mark @MARK_BELOW;
+  pos base lamedhuyg <anchor 287 -39> mark @MARK_BELOW;
+  pos base memuyg <anchor 240 -192> mark @MARK_BELOW;
+  pos base nunuyg <anchor 324 -64> mark @MARK_BELOW;
+  pos base samekhuyg <anchor 198 -158> mark @MARK_BELOW;
+  pos base peuyg <anchor 271 -30> mark @MARK_BELOW;
+  pos base sadheuyg <anchor 376 -42> mark @MARK_BELOW;
+  pos base reshuyg <anchor 202 -151> mark @MARK_BELOW;
+  pos base shinuyg <anchor 218 -165> mark @MARK_BELOW;
+  pos base tawuyg <anchor 400 -55> mark @MARK_BELOW;
+  pos base leshuyg <anchor 144 -220> mark @MARK_BELOW;
+  pos base alephuyg.init <anchor 106 -61> mark @MARK_BELOW;
+  pos base alephuyg.medi <anchor 80 -30> mark @MARK_BELOW;
+  pos base bethuyg.init <anchor 160 -38> mark @MARK_BELOW;
+  pos base bethuyg.medi <anchor 162 -30> mark @MARK_BELOW;
+  pos base gimelHethuyg.init <anchor 122 -124> mark @MARK_BELOW;
+  pos base gimelHethuyg.medi <anchor 126 -41> mark @MARK_BELOW;
+  pos base kaphuyg.init <anchor 18 -190> mark @MARK_BELOW;
+  pos base kaphuyg.medi <anchor 27 -186> mark @MARK_BELOW;
+  pos base lamedhuyg.init <anchor 218 -64> mark @MARK_BELOW;
+  pos base lamedhuyg.medi <anchor 146 -30> mark @MARK_BELOW;
+  pos base leshuyg.init <anchor 130 -201> mark @MARK_BELOW;
+  pos base leshuyg.medi <anchor 145 -202> mark @MARK_BELOW;
+  pos base memuyg.init <anchor 32 -204> mark @MARK_BELOW;
+  pos base memuyg.medi <anchor 140 -189> mark @MARK_BELOW;
+  pos base nunuyg.init <anchor 82 -48> mark @MARK_BELOW;
+  pos base nunuyg.medi <anchor 94 -30> mark @MARK_BELOW;
+  pos base peuyg.init <anchor 22 -152> mark @MARK_BELOW;
+  pos base peuyg.medi <anchor 20 -143> mark @MARK_BELOW;
+  pos base reshuyg.init <anchor 125 -30> mark @MARK_BELOW;
+  pos base reshuyg.medi <anchor 131 -30> mark @MARK_BELOW;
+  pos base sadheuyg.init <anchor 151 -30> mark @MARK_BELOW;
+  pos base sadheuyg.medi <anchor 129 -30> mark @MARK_BELOW;
+  pos base samekhuyg.init <anchor 145 -138> mark @MARK_BELOW;
+  pos base samekhuyg.medi <anchor 161 -154> mark @MARK_BELOW;
+  pos base shinuyg.init <anchor 144 -156> mark @MARK_BELOW;
+  pos base shinuyg.medi <anchor 150 -159> mark @MARK_BELOW;
+  pos base tawuyg.init <anchor 164 -139> mark @MARK_BELOW;
+  pos base tawuyg.medi <anchor 182 -49> mark @MARK_BELOW;
+  pos base wawuyg.init <anchor 118 -30> mark @MARK_BELOW;
+  pos base wawuyg.medi <anchor 120 -30> mark @MARK_BELOW;
+  pos base yodhuyg.init <anchor 149 -52> mark @MARK_BELOW;
+  pos base yodhuyg.medi <anchor 129 -30> mark @MARK_BELOW;
+  pos base kaphuyg.fina_leshuyg.fina <anchor 326 -275> mark @MARK_BELOW;
+  pos base kaphuyg.fina_wawuyg.fina <anchor 307 -129> mark @MARK_BELOW;
+  pos base kaphuyg.init_leshuyg.init <anchor 274 -304> mark @MARK_BELOW;
+  pos base kaphuyg.medi_leshuyg.medi <anchor 262 -275> mark @MARK_BELOW;
+  pos base kaphuyg.medi_wawuyg.medi <anchor 273 -131> mark @MARK_BELOW;
+  pos base alephuyg <anchor 392 -65> mark @MARK_BELOW;
+  pos base alephuyg.fina <anchor 394 -37> mark @MARK_BELOW;
+  pos base bethuyg.fina <anchor 366 -38> mark @MARK_BELOW;
+  pos base finalHethuyg.fina <anchor 396 -46> mark @MARK_BELOW;
+  pos base gimelHethuyg.fina <anchor 183 -195> mark @MARK_BELOW;
+  pos base kaphuyg.alt <anchor 154 -30> mark @MARK_BELOW;
+  pos base kaphuyg.fina <anchor 394 -45> mark @MARK_BELOW;
+  pos base lamedhuyg.fina <anchor 291 -37> mark @MARK_BELOW;
+  pos base leshuyg.fina <anchor 146 -204> mark @MARK_BELOW;
+  pos base memuyg.fina <anchor 134 -190> mark @MARK_BELOW;
+  pos base nunuyg.fina <anchor 328 -65> mark @MARK_BELOW;
+  pos base peuyg.fina <anchor 284 -30> mark @MARK_BELOW;
+  pos base reshuyg.fina <anchor 223 -152> mark @MARK_BELOW;
+  pos base sadheuyg.fina <anchor 240 -305> mark @MARK_BELOW;
+  pos base samekhuyg.fina <anchor 174 -156> mark @MARK_BELOW;
+  pos base shinuyg.fina <anchor 226 -158> mark @MARK_BELOW;
+  pos base tawuyg.fina <anchor 286 -279> mark @MARK_BELOW;
+  pos base wawuyg.fina <anchor 232 -31> mark @MARK_BELOW;
+  pos base yodhuyg.fina <anchor 201 -75> mark @MARK_BELOW;
+  pos base zayinuyg.fina <anchor 150 -59> mark @MARK_BELOW;
+  pos base memuyg_leshuyg <anchor 298 -317> mark @MARK_BELOW;
+  pos base memuyg.fina_leshuyg.fina <anchor 306 -326> mark @MARK_BELOW;
+  pos base memuyg.init_leshuyg.init <anchor 302 -318> mark @MARK_BELOW;
+  pos base peuyg_leshuyg <anchor 324 -261> mark @MARK_BELOW;
+  pos base peuyg.fina_leshuyg.fina <anchor 327 -261> mark @MARK_BELOW;
+  pos base peuyg.init_leshuyg.init <anchor 254 -268> mark @MARK_BELOW;
+  pos base peuyg.fina_wawuyg.fina <anchor 307 -136> mark @MARK_BELOW;
+  pos base peuyg.init_wawuyg.init <anchor 268 -145> mark @MARK_BELOW;
+  pos base peuyg_wawuyg <anchor 299 -143> mark @MARK_BELOW;
+  pos base memuyg.medi_leshuyg.medi <anchor 301 -315> mark @MARK_BELOW;
+  pos base peuyg.medi_leshuyg.medi <anchor 262 -260> mark @MARK_BELOW;
+  pos base peuyg.medi_wawuyg.medi <anchor 274 -146> mark @MARK_BELOW;
+  pos base kaphuyg.medi_wawuyg.medi.alt <anchor 271 -127> mark @MARK_BELOW;
+  pos base kaphuyg.init_wawuyg.init <anchor 279 -159> mark @MARK_BELOW;
+  pos base uni25CC <anchor 330 -30> mark @MARK_BELOW;
+} mark_below_base;
+
+feature abvm {
+  lookup mark_above_base;
+} abvm;
+
+feature blwm {
+  lookup mark_below_base;
+} blwm;
+
+feature mark {
+  lookup mark_above_base;
+  lookup mark_below_base;
+} mark;
